@@ -1,0 +1,43 @@
+{
+  "name": "patchwork",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A framework-free autonomous dev team that drafts a dependency-free Node.js CLI through a shared message board.",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm test",
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "demo": "tsx demo/run.ts",
+    "typecheck": "tsc -p tsconfig.check.json"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.120",
+    "@ai-sdk/openai": "^4.0.134",
+    "@ai-sdk/openai-compatible": "^3.0.105",
+    "ai": "^7.1.5",
+    "commander": "^15.1.0",
+    "dotenv": "^18.0.10",
+    "proper-lockfile": "^4.1.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/proper-lockfile": "^4.1.4",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}

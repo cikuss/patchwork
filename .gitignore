@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+output/
+*.log
+.DS_Store
+
+# Local secrets and session data
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.env
+*credentials*.json
+*secrets*.json
+*.csv
+checkpoints.json*

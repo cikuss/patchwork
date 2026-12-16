@@ -1,0 +1,30 @@
+{
+  "summary": "A greeting CLI; run it with node cli.mjs.",
+  "notes": [],
+  "checksPassed": true,
+  "checks": [
+    {
+      "command": "node --check cli.mjs",
+      "passed": true,
+      "output": ""
+    },
+    {
+      "command": "parse package.json",
+      "passed": true,
+      "output": "valid JSON"
+    }
+  ],
+  "startedAt": "2026-12-14T23:28:52.162Z",
+  "finishedAt": "2026-12-14T23:28:53.488Z",
+  "durationMs": 1326,
+  "messageCount": 11,
+  "messagesByRole": {
+    "supervisor": 1,
+    "planner": 5,
+    "coder": 2,
+    "qa": 2,
+    "integrator": 1
+  },
+  "workspace": "examples\\demo-run\\2026-12-14T23-28-52-155Z-075c236c\\workspace",
+  "boardPath": "examples\\demo-run\\2026-12-14T23-28-52-155Z-075c236c\\shared\\board.jsonl"
+}
